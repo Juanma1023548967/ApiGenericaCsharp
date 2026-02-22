@@ -1,0 +1,6 @@
+@ApiGenericaCSharp_HostAddress = http://localhost:5064
+
+GET {{ApiGenericaCSharp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
